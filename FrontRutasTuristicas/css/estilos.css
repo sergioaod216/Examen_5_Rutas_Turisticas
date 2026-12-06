@@ -1,0 +1,5 @@
+[ng-cloak] { display: none !important; }
+#mapa-rutas { height: 400px; width: 100%; background: #e6ebef; }
+.list-group-item { text-align: left; }
+.list-group-item small { opacity: 0.8; }
+.table td, .table th { vertical-align: middle; }

@@ -1,0 +1,18 @@
+EXAMEN 5 - RUTAS TURÍSTICAS
+Universidad de Antioquia - Técnicas de Programación
+
+Aplicación web para gestionar rutas turísticas y sus paradas por ciudad, con visualización de recorridos en un mapa.
+
+**Tecnologías:** Java, Spring Boot, PostgreSQL, AngularJS, Bootstrap y Leaflet.
+
+**Instrucciones de ejecución:**
+
+1. Crear la base de datos rutasturisticas y ejecutar el DDL y DML.
+2. Abrir ApiRutasTuristicas en Visual Studio Code.
+3. Configurar la contraseña en PowerShell:
+   $env:DB_PASSWORD = "SU_CONTRASEÑA"
+4. Ejecutar mvn clean install.
+5. Ejecutar mvn spring-boot:run.
+6. Abrir RutasTuristicas.html con Live Server.
+
+Swagger: http://localhost:8080/swagger-ui/index.html
